@@ -29,6 +29,7 @@ Patch32:	lilo-22.6.1-turn-non-valid-boot-signature-into-a-warning.patch
 Patch35:	lilo-22.6.1-large-memory-option-by-default.patch
 Patch36:	lilo-23.2-no-debian.patch
 Patch37:	lilo-24.0-Fix-make-install-when-lilo.static-is-not-built.patch
+BuildRequires:	make
 BuildRequires:	texlive
 BuildRequires:	dev86
 BuildRequires:	dev86-devel
