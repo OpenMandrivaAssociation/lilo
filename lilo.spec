@@ -6,11 +6,11 @@
 Summary:	The boot loader for Linux and other operating systems
 Name:		lilo
 Version:	24.0
-Release:	2
+Release:	3
 Epoch:		1
 License:	MIT
 Group:		System/Kernel and hardware
-Url:		https://lilo.alioth.debian.org/
+Url:		https://www.joonet.de/lilo/
 Source0:	http://lilo.alioth.debian.org/ftp/sources/%{name}-%{version}.tar.gz
 Source1:	rosa_256c.uu
 Source2:	rosa_256c.dat
